@@ -2,9 +2,9 @@
 
 ### React
 
-+ [React Structure](https://github.com/twobin/twobin.blog/wiki/React Structure)
++ [React Structure](https://github.com/twobin/twobin.blog/wiki/ReactStructure)
 
-+ [Virtual DOM](https://github.com/twobin/twobin.blog/wiki/Virtual DOM)
++ [Virtual DOM](https://github.com/twobin/twobin.blog/wiki/VirtualDOM)
 
 + [Lifecycle](https://github.com/twobin/twobin.blog/wiki/Lifecycle)
 
@@ -16,7 +16,7 @@
 
 ### Redux
 
-+ [Redux Structure](https://github.com/twobin/twobin.blog/wiki/Redux Structure)
++ [Redux Structure](https://github.com/twobin/twobin.blog/wiki/ReduxStructure)
 
 + [Connect](https://github.com/twobin/twobin.blog/wiki/Connect)
 
@@ -26,7 +26,7 @@
 
 + [Loop](https://github.com/twobin/twobin.blog/wiki/Loop)
 
-+ [Local variable](https://github.com/twobin/twobin.blog/wiki/Local variable)
++ [Local variable](https://github.com/twobin/twobin.blog/wiki/LocalVariable)
 
 + [State](https://github.com/twobin/twobin.blog/wiki/State)
 
