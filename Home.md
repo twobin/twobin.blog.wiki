@@ -2,7 +2,7 @@
 
 ### React
 
-+ [React Structure](https://github.com/twobin/twobin.blog/wiki/ReactStructure)
++ [React Structure](https://github.com/twobin/twobin.blog/wiki/react_structure)
 
 + [Virtual DOM](https://github.com/twobin/twobin.blog/wiki/VirtualDOM)
 
